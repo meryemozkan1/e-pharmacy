@@ -1,0 +1,125 @@
+.ep-footer {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  padding-top: 40px;
+  padding-bottom: 24px;
+  margin-top: 48px;
+}
+
+.ep-footer__top {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.ep-footer__brand {
+  max-width: 310px;
+}
+
+.ep-footer__description {
+  margin-top: 20px;
+  font-size: var(--font-size-sm);
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.ep-footer__right {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.ep-footer__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.ep-footer__link {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-white);
+  transition: opacity var(--transition-fast);
+}
+
+.ep-footer__link:hover {
+  opacity: 0.8;
+}
+
+.ep-footer__socials {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ep-footer__social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: var(--color-white);
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.ep-footer__social-link:hover {
+  background-color: var(--color-white);
+  color: var(--color-primary);
+}
+
+.ep-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 16px;
+  padding-top: 24px;
+  font-size: var(--font-size-xs);
+  color: rgba(255, 255, 255, 0.88);
+  text-align: center;
+}
+
+.ep-footer__sep {
+  opacity: 0.4;
+}
+
+.ep-footer__legal {
+  transition: opacity var(--transition-fast);
+}
+
+.ep-footer__legal:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+  .ep-footer {
+    padding-top: 48px;
+    padding-bottom: 32px;
+  }
+
+  .ep-footer__top {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding-bottom: 56px;
+  }
+
+  .ep-footer__right {
+    align-items: flex-end;
+    gap: 28px;
+  }
+
+  .ep-footer__nav {
+    gap: 32px;
+  }
+
+  .ep-footer__bottom {
+    font-size: var(--font-size-sm);
+    gap: 20px;
+  }
+}

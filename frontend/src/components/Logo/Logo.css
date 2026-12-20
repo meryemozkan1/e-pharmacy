@@ -1,0 +1,45 @@
+.ep-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-lg);
+  letter-spacing: -0.02em;
+  flex-shrink: 0;
+}
+
+.ep-logo__mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.ep-logo--dark .ep-logo__text {
+  color: var(--color-dark);
+}
+
+.ep-logo--light .ep-logo__mark {
+  background-color: var(--color-white);
+  color: var(--color-primary);
+}
+
+.ep-logo--light .ep-logo__text {
+  color: var(--color-white);
+}
+
+@media (min-width: 768px) {
+  .ep-logo {
+    font-size: var(--font-size-xl);
+  }
+
+  .ep-logo__mark {
+    width: 44px;
+    height: 44px;
+    border-radius: 14px;
+  }
+}

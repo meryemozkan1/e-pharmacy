@@ -1,0 +1,20 @@
+.store-page {
+  padding-block: 40px 56px;
+}
+
+.page-title {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-dark);
+  margin-bottom: 32px;
+}
+
+@media (min-width: 768px) {
+  .store-page {
+    padding-block: 56px 72px;
+  }
+
+  .page-title {
+    font-size: 32px;
+  }
+}

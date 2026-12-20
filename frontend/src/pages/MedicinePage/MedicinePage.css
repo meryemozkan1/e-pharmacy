@@ -1,0 +1,113 @@
+.medicine-page {
+  padding-block: 40px 56px;
+}
+
+.medicine-page__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  margin-bottom: 28px;
+}
+
+.medicine-page__header .page-title {
+  margin-bottom: 0;
+}
+
+.medicine-page__promo-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-primary-tint);
+  color: var(--color-primary);
+  font-size: var(--font-size-xs);
+  font-weight: var(--font-weight-semibold);
+}
+
+.medicine-filters {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.medicine-filters__field {
+  position: relative;
+  width: 100%;
+}
+
+.medicine-filters__search-input {
+  padding-right: 42px;
+}
+
+.medicine-filters__search-icon {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  transform: translateY(-50%);
+  color: var(--color-dark);
+  pointer-events: none;
+}
+
+.medicine-filters__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.medicine-filters__btn,
+.medicine-filters__reset {
+  padding-inline: 24px;
+}
+
+.medicine-page__count {
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  margin-bottom: 20px;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+@media (min-width: 640px) {
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 768px) {
+  .medicine-page {
+    padding-block: 56px 72px;
+  }
+
+  .medicine-filters {
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .medicine-filters__field--select {
+    max-width: 220px;
+  }
+
+  .medicine-filters__field--search {
+    max-width: 240px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .products-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px 20px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .products-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
